@@ -1,21 +1,35 @@
-# Wordle - Multilingual Desktop Game
+# Multilingual Wordle
 
-This is a Python desktop implementation of the popular word-guessing
-game [Wordle](https://www.nytimes.com/games/wordle/index.html), built with `CustomTkinter`. Players have six attempts
-to guess the 5-letter secret word, with color-coded feedback indicating correct, misplaced, or incorrect letters. The
-game supports multiple languages (English, Norwegian, Ukrainian) and includes an optional on-screen keyboard to track
-used letters and provide an alternative input method.
+A desktop [Wordle](https://www.nytimes.com/games/wordle/index.html) clone in Python and [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter). Guess the 5-letter word in six tries.
 
-Players can choose from several themes, including classic, high-contrast and custom color schemes. Each day features a
-deterministic "word of the day", so everyone faces the same challenge. Pop-up messages guide users through invalid
-guesses, repeated words, and game completion, ensuring a smooth, intuitive experience.
+![English UI](assets/app_screenshot_en.jpeg)
 
-Below are screenshots showcasing the game's interface in English, Norwegian, and Ukrainian:
+[Demo video](assets/demo.mp4)
 
-![Wordle English UI](assets/app_screenshot_en.jpeg)
+## Features
 
-![Wordle Norwegian UI](assets/app_screenshot_no.jpeg)
+- **Languages:** English, Norwegian, Ukrainian. The interface and the word list both switch.
+- **Themes:** Classic Dark/Light, High Contrast Dark/Light, Midnight Blue & Rose, Blush & Teal.
+- **On-screen keyboard:** optional. It shows which letters you've used and can be used to type.
+- **Guess checks:** warns about invalid or repeated words.
 
-![Wordle Ukrainian UI](assets/app_screenshot_ua.jpeg)
+## Run
 
-To see the game in action, check out this short [demo video](assets/demo.mp4).
+```bash
+pip install customtkinter
+python main.py
+```
+
+## Project layout
+
+```
+main.py         # the whole game: UI, themes, translations, game logic
+dictionaries/   # word lists, one CSV per language
+assets/         # screenshots and demo video
+```
+
+## Screenshots
+
+| Norwegian | Ukrainian |
+|---|---|
+| ![Norwegian UI](assets/app_screenshot_no.jpeg) | ![Ukrainian UI](assets/app_screenshot_ua.jpeg) |
