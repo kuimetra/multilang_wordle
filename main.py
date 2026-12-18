@@ -126,7 +126,7 @@ UI_STRINGS = {
         "about_intro": "Wordle - це гра, у якій потрібно вгадати слово з 5 літер за 6 спроб.",
         "about_rules": "Після кожної спроби колір плиток показує, наскільки близька відповідь:",
         "example_letters": ["А", "Б", "В"],
-        "correct_description": "A є в слові і на правильному місці",
+        "correct_description": "А є в слові і на правильному місці",
         "misplaced_description": "Б є в слові, але не на цій позиції",
         "wrong_description": "В немає в слові",
         "message_buttons": {
@@ -531,11 +531,12 @@ def open_keyboard():
     Opens the on-screen keyboard in a new window.
     """
     global keyboard_window
-    keyboard_buttons.clear()
 
     if keyboard_window is not None and keyboard_window.winfo_exists():
         keyboard_window.lift()
         return
+
+    keyboard_buttons.clear()
 
     lang = lang_box.get()
 
